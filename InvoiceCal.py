@@ -1,3 +1,4 @@
+#Simone Frazier 2/16 CIS261 InvoiceCalculator
 def get_price():
     while True:
         try:
@@ -30,7 +31,6 @@ def get_quantity():
             print("Invalid quantity. Please enter a whole number (example: 3).")
 
 
-# Main program loop
 while True:
     price = get_price()
     quantity = get_quantity()
@@ -43,7 +43,6 @@ while True:
     print(f"Total:    ${total:.2f}")
     print("---------------------\n")
 
-    # Safe continue prompt
     while True:
         again = input("Enter another line item? (y/n): ").strip().lower()
 
@@ -54,3 +53,4 @@ while True:
             exit()
         else:
             print("Please enter 'y' or 'n'.")
+
